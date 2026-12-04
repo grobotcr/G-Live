@@ -1,0 +1,20 @@
+G-LIVE 0.5 — 21 octubre 2026
+
+Windows x64 Release: compilación aprobada con MSVC 19.51, Windows SDK
+10.0.26100 y JUCE 8.0.6. Producto VST3: G-LIVE 0.5.0.
+La identidad VST3 y los identificadores de parámetros se conservan desde
+GASUITE 0.4 y RSUITE 0.3 para mantener la compatibilidad de sesiones.
+
+Pruebas DSP en Windows: aprobadas. Cubren transparencia, mono/estéreo,
+tasas de muestreo, bloques, compresión, delay, doblado, puerta, polaridad,
+pegada, octava, variantes de instrumentos y amplificador de guitarra.
+
+Pruebas integradas: aprobados los 26 presets originales (10 de voz y 16
+de batería). Conservan Entrada, Salida, polaridad y Bypass. El indicador
+de cambios manuales y la restauración de valores editados también pasan.
+Se generó y revisó una captura del editor de G-LIVE con el logo vectorial.
+
+pluginval nivel 5: exit code 0 y SUCCESS en el registro de validation.
+Verifica carga, editor, audio, estado, automatización y buses VST3.
+
+No hay equivalencia sonora medida con CLA ni pruebas en todos los DAWs.
